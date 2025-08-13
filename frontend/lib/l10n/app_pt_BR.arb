@@ -1,0 +1,134 @@
+{
+  "@@locale": "pt_BR",
+  
+  "appName": "FastMind",
+  "appTagline": "Jejum Intermitente Inteligente",
+
+  "common": {
+    "ok": "OK",
+    "cancel": "Cancelar",
+    "save": "Salvar",
+    "delete": "Excluir",
+    "edit": "Editar",
+    "loading": "Carregando...",
+    "error": "Erro",
+    "retry": "Tentar novamente",
+    "success": "Sucesso",
+    "confirm": "Confirmar",
+    "back": "Voltar",
+    "next": "Avançar"
+  },
+
+  "auth": {
+    "signIn": "Entrar",
+    "signUp": "Cadastrar",
+    "signOut": "Sair",
+    "email": "E-mail",
+    "password": "Senha",
+    "forgotPassword": "Esqueceu a senha?",
+    "createAccount": "Criar conta",
+    "alreadyHaveAccount": "Já tem uma conta?",
+    "dontHaveAccount": "Não tem uma conta?"
+  },
+
+  "profile": {
+    "title": "Perfil",
+    "name": "Nome",
+    "age": "Idade",
+    "gender": "Gênero",
+    "height": "Altura",
+    "weight": "Peso",
+    "goal": "Objetivo",
+    "level": "Nível de Experiência",
+    "genderOptions": {
+      "male": "Masculino",
+      "female": "Feminino",
+      "other": "Outro",
+      "preferNotToSay": "Prefiro não dizer"
+    },
+    "goalOptions": {
+      "weightLoss": "Perda de Peso",
+      "energy": "Energia",
+      "focus": "Foco",
+      "metabolicHealth": "Saúde Metabólica"
+    },
+    "levelOptions": {
+      "beginner": "Iniciante",
+      "intermediate": "Intermediário",
+      "advanced": "Avançado"
+    }
+  },
+
+  "fasting": {
+    "startFast": "Iniciar Jejum",
+    "stopFast": "Encerrar Jejum",
+    "fastInProgress": "Jejum em Andamento",
+    "timeRemaining": "Tempo Restante",
+    "elapsedTime": "Tempo Decorrido",
+    "targetTime": "Tempo Alvo",
+    "protocols": {
+      "12:12": "12:12 - Iniciante",
+      "14:10": "14:10 - Equilibrado",
+      "16:8": "16:8 - Popular",
+      "18:6": "18:6 - Avançado",
+      "20:4": "20:4 - Especialista",
+      "OMAD": "Uma Refeição por Dia",
+      "5:2": "5:2 - Semanal"
+    },
+    "mood": {
+      "great": "Ótimo",
+      "good": "Bom",
+      "neutral": "Normal",
+      "difficult": "Difícil",
+      "veryDifficult": "Muito Difícil"
+    }
+  },
+
+  "recommendations": {
+    "title": "Recomendações",
+    "recipes": "Receitas",
+    "motivation": "Motivação",
+    "hydration": "Hidratação",
+    "protocolAdjustment": "Ajuste de Protocolo"
+  },
+
+  "premium": {
+    "title": "Premium",
+    "subscribe": "Assinar",
+    "restore": "Restaurar Compra",
+    "features": {
+      "title": "Recursos Premium",
+      "ai": "Recomendações Avançadas de IA",
+      "themes": "Temas Personalizados",
+      "nutrition": "Diário Nutricional",
+      "mood": "Monitoramento de Humor",
+      "meditation": "Áudios de Meditação"
+    }
+  },
+
+  "settings": {
+    "title": "Configurações",
+    "language": "Idioma",
+    "theme": "Tema",
+    "notifications": "Notificações",
+    "privacy": "Privacidade",
+    "about": "Sobre",
+    "exportData": "Exportar Dados",
+    "deleteAccount": "Excluir Conta",
+    "themeOptions": {
+      "system": "Sistema",
+      "light": "Claro",
+      "dark": "Escuro"
+    }
+  },
+
+  "errors": {
+    "general": "Algo deu errado",
+    "network": "Erro de conexão",
+    "invalidCredentials": "Credenciais inválidas",
+    "invalidEmail": "E-mail inválido",
+    "weakPassword": "Senha muito fraca",
+    "emailInUse": "E-mail já está em uso",
+    "userNotFound": "Usuário não encontrado"
+  }
+}

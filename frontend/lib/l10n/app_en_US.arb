@@ -1,0 +1,134 @@
+{
+  "@@locale": "en_US",
+  
+  "appName": "FastMind",
+  "appTagline": "Intelligent Intermittent Fasting",
+
+  "common": {
+    "ok": "OK",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "loading": "Loading...",
+    "error": "Error",
+    "retry": "Retry",
+    "success": "Success",
+    "confirm": "Confirm",
+    "back": "Back",
+    "next": "Next"
+  },
+
+  "auth": {
+    "signIn": "Sign In",
+    "signUp": "Sign Up",
+    "signOut": "Sign Out",
+    "email": "Email",
+    "password": "Password",
+    "forgotPassword": "Forgot Password?",
+    "createAccount": "Create Account",
+    "alreadyHaveAccount": "Already have an account?",
+    "dontHaveAccount": "Don't have an account?"
+  },
+
+  "profile": {
+    "title": "Profile",
+    "name": "Name",
+    "age": "Age",
+    "gender": "Gender",
+    "height": "Height",
+    "weight": "Weight",
+    "goal": "Goal",
+    "level": "Experience Level",
+    "genderOptions": {
+      "male": "Male",
+      "female": "Female",
+      "other": "Other",
+      "preferNotToSay": "Prefer not to say"
+    },
+    "goalOptions": {
+      "weightLoss": "Weight Loss",
+      "energy": "Energy",
+      "focus": "Focus",
+      "metabolicHealth": "Metabolic Health"
+    },
+    "levelOptions": {
+      "beginner": "Beginner",
+      "intermediate": "Intermediate",
+      "advanced": "Advanced"
+    }
+  },
+
+  "fasting": {
+    "startFast": "Start Fast",
+    "stopFast": "Stop Fast",
+    "fastInProgress": "Fast in Progress",
+    "timeRemaining": "Time Remaining",
+    "elapsedTime": "Elapsed Time",
+    "targetTime": "Target Time",
+    "protocols": {
+      "12:12": "12:12 - Beginner",
+      "14:10": "14:10 - Balanced",
+      "16:8": "16:8 - Popular",
+      "18:6": "18:6 - Advanced",
+      "20:4": "20:4 - Expert",
+      "OMAD": "One Meal A Day",
+      "5:2": "5:2 - Weekly"
+    },
+    "mood": {
+      "great": "Great",
+      "good": "Good",
+      "neutral": "Neutral",
+      "difficult": "Difficult",
+      "veryDifficult": "Very Difficult"
+    }
+  },
+
+  "recommendations": {
+    "title": "Recommendations",
+    "recipes": "Recipes",
+    "motivation": "Motivation",
+    "hydration": "Hydration",
+    "protocolAdjustment": "Protocol Adjustment"
+  },
+
+  "premium": {
+    "title": "Premium",
+    "subscribe": "Subscribe",
+    "restore": "Restore Purchase",
+    "features": {
+      "title": "Premium Features",
+      "ai": "Advanced AI Recommendations",
+      "themes": "Custom Themes",
+      "nutrition": "Nutrition Diary",
+      "mood": "Mood Tracking",
+      "meditation": "Meditation Audio"
+    }
+  },
+
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "theme": "Theme",
+    "notifications": "Notifications",
+    "privacy": "Privacy",
+    "about": "About",
+    "exportData": "Export Data",
+    "deleteAccount": "Delete Account",
+    "themeOptions": {
+      "system": "System",
+      "light": "Light",
+      "dark": "Dark"
+    }
+  },
+
+  "errors": {
+    "general": "Something went wrong",
+    "network": "Network error",
+    "invalidCredentials": "Invalid credentials",
+    "invalidEmail": "Invalid email address",
+    "weakPassword": "Password is too weak",
+    "emailInUse": "Email is already in use",
+    "userNotFound": "User not found"
+  }
+}

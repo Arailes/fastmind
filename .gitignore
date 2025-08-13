@@ -1,0 +1,83 @@
+# Flutter/Dart
+/frontend/.dart_tool/
+/frontend/.flutter-plugins
+/frontend/.flutter-plugins-dependencies
+/frontend/.packages
+/frontend/build/
+/frontend/.pub-cache/
+/frontend/.pub/
+/frontend/coverage/
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+
+# Node.js
+/backend/node_modules/
+/backend/npm-debug.log
+/backend/yarn-debug.log*
+/backend/yarn-error.log*
+/backend/.env
+/backend/dist/
+/backend/coverage/
+/backend/.nyc_output/
+
+# Terraform
+/infra/.terraform/
+/infra/*.tfstate
+/infra/*.tfstate.*
+/infra/*.tfvars
+/infra/crash.log
+/infra/.terraformrc
+/infra/terraform.rc
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+*.swp
+.project
+.classpath
+.settings/
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Firebase
+.firebase/
+**/google-services.json
+**/GoogleService-Info.plist
+
+# Keys and Secrets
+*.jks
+*.keystore
+*.p12
+*.key
+*.mobileprovision
+*.env
+*.env.*
+!.env.example
+
+# Fastlane
+/frontend/android/fastlane/report.xml
+/frontend/android/fastlane/Preview.html
+/frontend/android/fastlane/screenshots
+/frontend/ios/fastlane/report.xml
+/frontend/ios/fastlane/Preview.html
+/frontend/ios/fastlane/screenshots
+
+# Local development
+docker-compose.override.yml
